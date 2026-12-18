@@ -99,8 +99,6 @@ pr-perbaiki)  # Latihan 2.5 akhir -> BUKTI no.5 (bagian diperbaiki)
   ;;
 
 pr-akhir)  # Tugas akhir: PR README + coverage gate 80%
-  git checkout main
-  git pull origin main
   git checkout -b tugas-akhir
   git add -A
   git commit -m "docs: add README and finalize pipeline" || echo "(tidak ada perubahan)"
